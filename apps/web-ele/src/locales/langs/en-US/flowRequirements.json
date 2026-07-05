@@ -1,0 +1,61 @@
+{
+  "title": "Flow Records",
+  "search": {
+    "username": "Username",
+    "usernamePlaceholder": "Enter username",
+    "userId": "User ID",
+    "userIdPlaceholder": "Enter user ID",
+    "ruleType": "Rule Type",
+    "status": "Status",
+    "timeRange": "Time Range",
+    "startTime": "Start Time",
+    "endTime": "End Time",
+    "selectPlaceholder": "Select",
+    "search": "Search",
+    "reset": "Reset"
+  },
+  "table": {
+    "username": "Username",
+    "userId": "User ID",
+    "ruleType": "Rule Type",
+    "sourceOrder": "Source Order",
+    "amount": "Amount",
+    "bonus": "Bonus",
+    "multiple": "Multiplier",
+    "requiredFlow": "Required Flow",
+    "completed": "Completed",
+    "remaining": "Remaining",
+    "progress": "Progress",
+    "status": "Status",
+    "startTime": "Start Time",
+    "expireTime": "Expire Time",
+    "completeTime": "Complete Time",
+    "remark": "Remark",
+    "createdAt": "Created At",
+    "action": "Action",
+    "edit": "Edit"
+  },
+  "dialog": {
+    "title": "Edit Flow Requirement",
+    "status": "Status",
+    "expireTime": "Expire Time",
+    "remark": "Remark",
+    "cancel": "Cancel",
+    "confirm": "Confirm"
+  },
+  "option": {
+    "status": {
+      "inProgress": "In Progress",
+      "completed": "Completed",
+      "expired": "Expired",
+      "closed": "Closed"
+    }
+  },
+  "message": {
+    "fetchFailed": "Failed to fetch flow requirements",
+    "optionsFailed": "Failed to fetch flow options",
+    "updateFailed": "Update failed",
+    "updateSuccess": "Update successful",
+    "statusRequired": "Please select a status"
+  }
+}

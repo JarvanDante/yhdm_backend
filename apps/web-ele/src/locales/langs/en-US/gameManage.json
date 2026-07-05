@@ -1,0 +1,114 @@
+{
+  "title": "Game Management",
+  "search": {
+    "platform": "Platform",
+    "platformPlaceholder": "Select Platform",
+    "vendor": "Vendor",
+    "vendorPlaceholder": "Enter Vendor",
+    "gameName": "Game Name",
+    "gameNamePlaceholder": "Enter Game Name",
+    "gameCode": "Game Code",
+    "gameCodePlaceholder": "Enter Game Code",
+    "gameType": "Game Type",
+    "gameTypePlaceholder": "Select Game Type",
+    "hot": "Hot",
+    "hotPlaceholder": "Select",
+    "recommend": "Recommend",
+    "recommendPlaceholder": "Select",
+    "isNew": "New Game",
+    "isNewPlaceholder": "Select",
+    "status": "Status",
+    "statusPlaceholder": "Select Status",
+    "query": "Query",
+    "reset": "Reset"
+  },
+  "table": {
+    "gameId": "Game ID",
+    "gameImage": "Game Image",
+    "platform": "Platform",
+    "vendor": "Vendor",
+    "gameName": "Game Name",
+    "gameCode": "Game Code",
+    "gameType": "Game Type",
+    "sort": "Sort",
+    "hot": "Hot",
+    "recommend": "Recommend",
+    "isNew": "New",
+    "status": "Status",
+    "actions": "Actions"
+  },
+  "options": {
+    "all": "All",
+    "yes": "Yes",
+    "no": "No",
+    "enabled": "Enabled",
+    "disabled": "Disabled",
+    "platform": {
+      "ONE": "ONE",
+      "AG": "AG",
+      "BBIN": "BBIN",
+      "CQ9": "CQ9",
+      "MG": "MG",
+      "PT": "PT"
+    },
+    "gameType": {
+      "SLOTS": "Slots",
+      "LIVE": "Live",
+      "FISH": "Fish",
+      "CARD": "Card",
+      "SPORT": "Sport",
+      "ESPORT": "Esport"
+    }
+  },
+  "dialog": {
+    "editTitle": "Edit Game",
+    "cancel": "Cancel",
+    "save": "Save"
+  },
+  "form": {
+    "gameId": "Game ID",
+    "vendor": "Vendor",
+    "vendorPlaceholder": "Enter Vendor",
+    "vendorRequired": "Vendor is required",
+    "gameName": "Game Name",
+    "gameNamePlaceholder": "Enter Game Name",
+    "gameNameRequired": "Game name is required",
+    "gameCode": "Game Code",
+    "gameCodePlaceholder": "Enter Game Code",
+    "gameCodeRequired": "Game code is required",
+    "gameType": "Game Type",
+    "gameTypePlaceholder": "Select Game Type",
+    "gameTypeRequired": "Game type is required",
+    "hot": "Hot",
+    "recommend": "Recommend",
+    "isNew": "New Game",
+    "sort": "Sort",
+    "sortPlaceholder": "Enter Sort",
+    "status": "Status"
+  },
+  "message": {
+    "fetchListFailed": "Failed to fetch game list",
+    "updateSuccess": "Update successful",
+    "updateFailed": "Update failed"
+  },
+  "gameClass": {
+    "title": "Game Categories",
+    "categories": {
+      "1": "Live Broadcast",
+      "2": "Lottery Games",
+      "3": "Live Casino",
+      "4": "Slot Games",
+      "5": "Card Games"
+    },
+    "gameName": "Game Name",
+    "platform": "Platform",
+    "status": "Status",
+    "emptyText": "No games available",
+    "message": {
+      "fetchFailed": "Failed to fetch game list",
+      "updateFailed": "Failed to update game status",
+      "enabled": "Enabled",
+      "disabled": "Disabled"
+    }
+  }
+}

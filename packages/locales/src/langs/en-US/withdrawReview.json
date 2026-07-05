@@ -1,0 +1,57 @@
+{
+  "title": "Withdrawal Review",
+  "withdrawInfo": {
+    "title": "Withdrawal Information",
+    "userId": "User ID",
+    "username": "Username",
+    "withdrawAmount": "Withdrawal Amount",
+    "bankCard": "Bank Card",
+    "applyTime": "Apply Time",
+    "currentBalance": "Current Balance",
+    "frozenBalance": "Frozen Balance"
+  },
+  "fundCompliance": {
+    "title": "Fund Compliance & Flow",
+    "totalRecharge": "Total Recharge",
+    "validBet": "Valid Bet",
+    "requiredFlow": "Required Flow",
+    "remainingFlow": "Remaining Flow",
+    "todayRecharge": "Today Recharge",
+    "todayWithdraw": "Today Withdraw",
+    "flowCompleted": "Flow Completed",
+    "flowNotCompleted": "Flow Not Completed"
+  },
+  "extendedInfo": {
+    "title": "Extended Information",
+    "registerTime": "Register Time",
+    "registerIp": "Register IP",
+    "vipLevel": "VIP Level",
+    "totalWithdrawCount": "Total Withdraw Count",
+    "totalWinLose": "Total Win/Lose",
+    "totalBetMultiple": "Total Bet Multiple"
+  },
+  "warnings": {
+    "amountExceedBalance": "Withdrawal amount exceeds total balance (current + frozen), please verify!",
+    "amountTooLarge": "Withdrawal amount is large, accounting for {percent}% of total balance",
+    "newUser": "New registered user (registration time less than 1 day)",
+    "suspectedMoneyLaundering": "Today's recharge equals today's withdrawal, suspected money laundering"
+  },
+  "decision": {
+    "label": "Review Decision",
+    "approve": "Approve",
+    "reject": "Reject",
+    "rejectReasonLabel": "Reject Reason",
+    "rejectReasonPlaceholder": "Please enter reject reason",
+    "rejectReasonRequired": "Please fill in the reject reason"
+  },
+  "actions": {
+    "cancel": "Cancel",
+    "confirm": "Confirm"
+  },
+  "messages": {
+    "fetchFailed": "Failed to fetch withdrawal records",
+    "fetchDetailFailed": "Failed to fetch review details",
+    "reviewSuccess": "Review successful",
+    "reviewFailed": "Review failed"
+  }
+}

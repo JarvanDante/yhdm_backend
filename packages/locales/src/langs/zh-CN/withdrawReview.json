@@ -1,0 +1,57 @@
+{
+  "title": "提现审核",
+  "withdrawInfo": {
+    "title": "提现信息卡",
+    "userId": "用户ID",
+    "username": "用户名",
+    "withdrawAmount": "本次提现金额",
+    "bankCard": "银行卡号",
+    "applyTime": "申请时间",
+    "currentBalance": "当前余额",
+    "frozenBalance": "冻结余额"
+  },
+  "fundCompliance": {
+    "title": "资金合规与流水",
+    "totalRecharge": "总充值",
+    "validBet": "有效投注",
+    "requiredFlow": "所需流水",
+    "remainingFlow": "还需流水",
+    "todayRecharge": "今日充值",
+    "todayWithdraw": "今日提现",
+    "flowCompleted": "流水达标",
+    "flowNotCompleted": "流水未达标"
+  },
+  "extendedInfo": {
+    "title": "扩展信息",
+    "registerTime": "注册时间",
+    "registerIp": "注册IP",
+    "vipLevel": "VIP等级",
+    "totalWithdrawCount": "总提现次数",
+    "totalWinLose": "总输赢",
+    "totalBetMultiple": "总打码倍数"
+  },
+  "warnings": {
+    "amountExceedBalance": "提现金额超过总余额（当前余额+冻结余额），请核实！",
+    "amountTooLarge": "提现金额较大，占总余额的 {percent}%",
+    "newUser": "新注册用户（注册时间小于1天）",
+    "suspectedMoneyLaundering": "今日充值金额等于今日提现金额，疑似洗钱"
+  },
+  "decision": {
+    "label": "审核决策",
+    "approve": "通过",
+    "reject": "拒绝",
+    "rejectReasonLabel": "拒绝原因（英文）",
+    "rejectReasonPlaceholder": "请输入拒绝原因（英文）",
+    "rejectReasonRequired": "请填写拒绝原因"
+  },
+  "actions": {
+    "cancel": "取消",
+    "confirm": "确认"
+  },
+  "messages": {
+    "fetchFailed": "获取提现记录失败",
+    "fetchDetailFailed": "获取审核详情失败",
+    "reviewSuccess": "审核成功",
+    "reviewFailed": "审核失败"
+  }
+}

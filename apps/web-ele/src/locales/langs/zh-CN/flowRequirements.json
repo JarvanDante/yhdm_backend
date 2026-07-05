@@ -1,0 +1,61 @@
+{
+  "title": "流水记录",
+  "search": {
+    "username": "用户名",
+    "usernamePlaceholder": "请输入用户名",
+    "userId": "用户ID",
+    "userIdPlaceholder": "请输入用户ID",
+    "ruleType": "规则类型",
+    "status": "状态",
+    "timeRange": "时间范围",
+    "startTime": "开始时间",
+    "endTime": "结束时间",
+    "selectPlaceholder": "请选择",
+    "search": "搜索",
+    "reset": "重置"
+  },
+  "table": {
+    "username": "用户名",
+    "userId": "用户ID",
+    "ruleType": "规则类型",
+    "sourceOrder": "来源单号",
+    "amount": "金额",
+    "bonus": "红利",
+    "multiple": "倍数",
+    "requiredFlow": "所需流水",
+    "completed": "已完成",
+    "remaining": "剩余",
+    "progress": "进度",
+    "status": "状态",
+    "startTime": "开始时间",
+    "expireTime": "过期时间",
+    "completeTime": "完成时间",
+    "remark": "备注",
+    "createdAt": "创建时间",
+    "action": "操作",
+    "edit": "编辑"
+  },
+  "dialog": {
+    "title": "编辑流水要求",
+    "status": "状态",
+    "expireTime": "过期时间",
+    "remark": "备注",
+    "cancel": "取消",
+    "confirm": "确认"
+  },
+  "option": {
+    "status": {
+      "inProgress": "进行中",
+      "completed": "已完成",
+      "expired": "已过期",
+      "closed": "已关闭"
+    }
+  },
+  "message": {
+    "fetchFailed": "获取流水要求失败",
+    "optionsFailed": "获取流水类型选项失败",
+    "updateFailed": "更新失败",
+    "updateSuccess": "更新成功",
+    "statusRequired": "请选择状态"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "title": "Flow Rules",
+  "search": {
+    "ruleType": "Rule Type",
+    "ruleTypePlaceholder": "Select",
+    "status": "Status",
+    "statusPlaceholder": "Select",
+    "ruleName": "Name",
+    "ruleNamePlaceholder": "Enter rule name",
+    "query": "Search",
+    "reset": "Reset"
+  },
+  "button": {
+    "add": "Add Rule",
+    "edit": "Edit",
+    "delete": "Delete",
+    "cancel": "Cancel",
+    "confirm": "Confirm"
+  },
+  "table": {
+    "ruleName": "Rule Name",
+    "ruleType": "Rule Type",
+    "flowMultiple": "Flow Multiple",
+    "expireDays": "Expire Days",
+    "status": "Status",
+    "sort": "Sort",
+    "remark": "Remark",
+    "createdAt": "Created At",
+    "actions": "Actions"
+  },
+  "dialog": {
+    "addTitle": "Add Flow Rule",
+    "editTitle": "Edit Flow Rule",
+    "ruleName": "Rule Name",
+    "ruleType": "Rule Type",
+    "flowMultiple": "Flow Multiple",
+    "expireDays": "Expire Days",
+    "status": "Status",
+    "sort": "Sort",
+    "remark": "Remark"
+  },
+  "option": {
+    "ruleType": {
+      "deposit": "Deposit Flow",
+      "bonus": "Bonus Flow",
+      "rebate": "Rebate Flow",
+      "manual": "Manual Credit Flow",
+      "registerActivity": "Register Activity",
+      "rechargeActivity": "Recharge Activity",
+      "upgradeActivity": "Upgrade Activity",
+      "dailySign": "Daily Sign Activity",
+      "luckySpin": "Lucky Spin Activity"
+    },
+    "status": {
+      "enabled": "Enabled",
+      "disabled": "Disabled"
+    }
+  },
+  "message": {
+    "fetchFailed": "Failed to fetch flow rules",
+    "createSuccess": "Created successfully",
+    "createFailed": "Create failed",
+    "updateSuccess": "Updated successfully",
+    "updateFailed": "Update failed",
+    "deleteConfirm": "Are you sure you want to delete rule \"{name}\"? This action cannot be undone.",
+    "deleteSuccess": "Deleted successfully",
+    "deleteFailed": "Delete failed",
+    "ruleNameRequired": "Please enter rule name",
+    "ruleTypeRequired": "Please select rule type",
+    "flowMultipleRequired": "Please enter flow multiple",
+    "flowMultipleMin": "Flow multiple cannot be less than 0",
+    "expireDaysMin": "Expire days cannot be less than 0",
+    "sortMin": "Sort cannot be less than 0"
+  }
+}

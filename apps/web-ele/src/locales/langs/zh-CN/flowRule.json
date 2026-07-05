@@ -1,0 +1,75 @@
+{
+  "title": "流水规则",
+  "search": {
+    "ruleType": "规则类型",
+    "ruleTypePlaceholder": "请选择",
+    "status": "状态",
+    "statusPlaceholder": "请选择",
+    "ruleName": "名称",
+    "ruleNamePlaceholder": "请输入规则名称",
+    "query": "搜索",
+    "reset": "重置"
+  },
+  "button": {
+    "add": "添加规则",
+    "edit": "编辑",
+    "delete": "删除",
+    "cancel": "取消",
+    "confirm": "确定"
+  },
+  "table": {
+    "ruleName": "规则名称",
+    "ruleType": "规则类型",
+    "flowMultiple": "流水倍数",
+    "expireDays": "有效天数",
+    "status": "状态",
+    "sort": "排序",
+    "remark": "备注",
+    "createdAt": "创建时间",
+    "actions": "操作"
+  },
+  "dialog": {
+    "addTitle": "添加流水规则",
+    "editTitle": "编辑流水规则",
+    "ruleName": "规则名称",
+    "ruleType": "规则类型",
+    "flowMultiple": "流水倍数",
+    "expireDays": "有效天数",
+    "status": "状态",
+    "sort": "排序",
+    "remark": "备注"
+  },
+  "option": {
+    "ruleType": {
+      "deposit": "充值流水",
+      "bonus": "红利流水",
+      "rebate": "返水流水",
+      "manual": "人工加款流水",
+      "registerActivity": "注册送活动",
+      "rechargeActivity": "充值送活动",
+      "upgradeActivity": "升级送活动",
+      "dailySign": "每日签到活动",
+      "luckySpin": "大转盘活动"
+    },
+    "status": {
+      "enabled": "启用",
+      "disabled": "禁用"
+    }
+  },
+  "message": {
+    "fetchFailed": "获取流水规则失败",
+    "createSuccess": "添加成功",
+    "createFailed": "添加失败",
+    "updateSuccess": "更新成功",
+    "updateFailed": "更新失败",
+    "deleteConfirm": "确定要删除规则 \"{name}\" 吗？此操作不可恢复。",
+    "deleteSuccess": "删除成功",
+    "deleteFailed": "删除失败",
+    "ruleNameRequired": "请输入规则名称",
+    "ruleTypeRequired": "请选择规则类型",
+    "flowMultipleRequired": "请输入流水倍数",
+    "flowMultipleMin": "流水倍数不能小于 0",
+    "expireDaysMin": "有效天数不能小于 0",
+    "sortMin": "排序不能小于 0"
+  }
+}
